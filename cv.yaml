@@ -1,0 +1,68 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: Your Name
+  location: Your City, Country
+  email: your.email@example.com
+  phone: "+51 999 999 999"
+  website: https://yourwebsite.com
+  social_networks:
+    - network: LinkedIn
+      username: yourusername
+    - network: GitHub
+      username: yourusername
+  sections:
+    Profile Summary:
+      - A brief description of your professional background, key skills, and career goals. Highlight your most significant achievements and what makes you a strong candidate.
+    Experience:
+      - company: Company Name
+        position: Your Job Title
+        location: City, Country
+        start_date: 2023-01
+        end_date: present
+        highlights:
+          - "Accomplishment 1: Describe a key responsibility or achievement."
+          - "Accomplishment 2: Use action verbs and quantify results where possible."
+          - "Accomplishment 3: Mention technologies or methodologies used."
+      - company: Previous Company
+        position: Junior Developer
+        location: City, Country
+        start_date: 2021-01
+        end_date: 2022-12
+        highlights:
+          - Detail your role and contributions.
+          - Mention specific projects you worked on.
+    Education:
+      - institution: Your University
+        area: Degree Name (e.g., B.S. in Computer Science)
+        location: City, Country
+        start_date: 2017-09
+        end_date: 2021-06
+        highlights:
+          - "Relevant coursework: Algorithms, Data Structures, Software Engineering."
+          - "GPA: 3.8/4.0 (Optional)"
+    Certifications:
+      - name: Certification Name
+        location: Issuing Organization
+        date: 2022-05
+    Languages:
+      - label: Spanish
+        details: Native
+      - label: English
+        details: Professional working proficiency
+    Skills:
+      - label: Frontend
+        details: HTML, CSS, JavaScript, React, Angular, Vue.js
+      - label: Backend
+        details: Node.js, Python, Java, PostgreSQL, MongoDB
+      - label: Tools
+        details: Git, Docker, Kubernetes, AWS, Jenkins
+design:
+  theme: classic
+  header:
+    alignment: left
+    connections:
+      phone_number_format: international
+  entries:
+    degree_width: 0pt
+locale:
+  language: english

@@ -1,4 +1,12 @@
+# 📄 RenderCV Template - Plantilla Profesional
+
+> [!NOTE]
+> **This is a template repository.** You can use this project as a starting point for your own CV. For detailed instructions on how to use it, please see [Template_Instructions.md](file:///c:/Users/casve/Documents/2025-1-UNI/cv/rendercv/Template_Instructions.md).
+
+---
+
 <div align="center">
+
 <h1>RenderCV</h1>
 
 _Resume builder for academics and engineers, deployed at [rendercv.com](https://rendercv.com)_

@@ -4,7 +4,7 @@
 {% else %}
 {% set first_row_lines = entry.main_column.splitlines()|length %}
 {% endif %}
-#education-entry(
+#regular-entry(
   [
 {% for line in entry.main_column.splitlines()[:first_row_lines] %}
     {{ line|indent(4) }}
@@ -17,11 +17,6 @@
 
 {% endfor %}
   ],
-{% if design.templates.education_entry.degree_column %}
-  degree-column: [
-    {{ entry.degree_column|indent(4) }}
-  ],
-{% endif %}
 {% if not design.entries.short_second_row %}
   main-column-second-row: [
 {% for line in entry.main_column.splitlines()[first_row_lines:] %}
